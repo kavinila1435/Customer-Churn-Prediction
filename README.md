@@ -57,5 +57,7 @@ The interactive dashboard visualises:
 **Kavinila M**  
 B.Tech – Information Technology  
 Rathinam Technical Campus
+## Dashboard Preview
 
+![Customer Churn Dashboard](Screenshot%202026-11-30%20192548.png)
 ---
